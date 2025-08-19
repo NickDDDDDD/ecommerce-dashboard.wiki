@@ -46,20 +46,20 @@
 
 #### A. 项目初始化
 
--  使用 Vite + React + TS 创建项目
--  集成 TailwindCSS
--  配置 axios（含拦截器）
--  引入 Mock.js & vite-plugin-mock
--  引入 Mock.js & vite-plugin-mock
+-  [x] 使用 Vite + React + TS 创建项目
+-  [x] 集成 TailwindCSS
+-  [ ] 配置 axios（含拦截器）
+-  [ ] 引入 Mock.js & vite-plugin-mock
+-  [ ] 引入 Mock.js & vite-plugin-mock
 
 
 
 #### B. 页面布局
 
 -  搭建基础 Layout
-    - 顶部导航栏（LOGO + 用户信息占位）
-    - 左侧菜单（Dashboard、商品管理、订单管理）
-    - 主内容区（路由子页面）
+    - [x] 顶部导航栏（LOGO + 用户信息占位）
+    - [x] 左侧菜单（Dashboard、商品管理、订单管理）
+    - [x] 主内容区（路由子页面）
 
 
 
